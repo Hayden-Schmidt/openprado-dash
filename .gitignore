@@ -1,0 +1,6 @@
+.pio/
+sim/.pio/
+firmware/.pio/
+firmware/managed_components/
+*.png.tmp
+sim/include/../../.vscode/
